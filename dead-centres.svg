@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" role="img" aria-labelledby="title desc">
+<title id="title">The valve at opposite dead centres</title>
+<desc id="desc">With a 60 millimetre eccentric and 30 degree advance, the valve is 30 millimetres from centre in opposite directions. Left, two circles encode the two distances on opposite rays. Right, the signed coordinate on the leftward ray is negative, so both readings locate P on one circle.</desc>
+<rect width="920" height="540" fill="#fcfaf3"/>
+<path d="M460 30V510" stroke="#d4d3ca" stroke-width="2"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle" fill="#192d3e">
+ <g font-size="26" font-weight="bold">
+  <text x="230" y="46">Two valve circles</text><text x="690" y="46">One signed radius</text>
+ </g>
+ <g font-size="19">
+  <text x="230" y="79">Follow the crank in each case.</text><text x="690" y="79">Reverse the ray for a negative value.</text>
+ </g>
+ <g transform="translate(230 273)">
+  <g stroke-width="3">
+   <circle cx="42" cy="-72.7461" r="84" stroke="#13675f" fill="#e4f3ee"/>
+   <circle cx="-42" cy="72.7461" r="84" stroke="#a7441d" fill="#fbe9d9"/>
+  </g>
+  <g stroke="#82909a" stroke-width="1.6" stroke-dasharray="5 5" fill="none">
+   <path d="M0 -169V169M-168 0H168"/>
+   <path d="M84 -145.4923L0 0L-84 145.4923"/>
+  </g>
+  <circle cx="42" cy="-72.7461" r="3.5" fill="#13675f"/>
+  <circle cx="-42" cy="72.7461" r="3.5" fill="#a7441d"/>
+  <path d="M171 0l-12 -6v12zM-171 0l12 -6v12z" fill="#687885"/>
+  <g font-size="18" fill="#435361">
+   <text x="-196" y="6">180°</text><text x="190" y="6">0°</text>
+  </g>
+  <path d="M0 0H84" stroke="#13675f" stroke-width="5"/>
+  <circle cx="84" cy="0" r="6" fill="#13675f"/>
+  <path d="M0 0H-84" stroke="#a7441d" stroke-width="5"/>
+   <circle cx="-84" cy="0" r="6" fill="#a7441d"/>
+   <rect x="-110" y="32" width="88" height="23" fill="#fbe9d9"/><text x="-66" y="50" fill="#953b17" font-size="19">−30 mm</text>
+  <circle r="5" fill="#192d3e"/>
+  <path d="M-58 -26L-6 -3" stroke="#192d3e" stroke-width="1.2"/><text x="-70" y="-26" font-size="19">O</text>
+  <rect x="22" y="-57" width="89" height="23" fill="#e4f3ee"/><text x="66" y="-39" font-size="19" fill="#095d58">+30 mm</text>
+  <text x="103" y="26" font-size="19" fill="#192d3e">P</text>
+ </g>
+<g transform="translate(690 273)">
+  <g stroke-width="3">
+   <circle cx="42" cy="-72.7461" r="84" stroke="#13675f" fill="#e4f3ee"/>
+   
+  </g>
+  <g stroke="#82909a" stroke-width="1.6" stroke-dasharray="5 5" fill="none">
+   <path d="M0 -169V85M-168 0H168"/>
+   <path d="M84 -145.4923L0 0"/>
+  </g>
+  <circle cx="42" cy="-72.7461" r="3.5" fill="#13675f"/>
+  
+  <path d="M171 0l-12 -6v12zM-171 0l12 -6v12z" fill="#687885"/>
+  <g font-size="18" fill="#435361">
+   <text x="-196" y="6">180°</text><text x="190" y="6">0°</text>
+  </g>
+  <path d="M0 0H84" stroke="#13675f" stroke-width="5"/>
+  <circle cx="84" cy="0" r="6" fill="#13675f"/>
+  <path d="M-84 -4V4M-84 8Q0 114 84 8" stroke="#a7441d" stroke-width="2.5" stroke-dasharray="5 4" fill="none"/>
+   <path d="M86 6l-3 16 -10 -8z" fill="#a7441d"/>
+   <circle cx="84" cy="0" r="10" stroke="#a7441d" fill="none" stroke-width="2.5"/>
+   <text x="0" y="92" font-size="20" fill="#953b17">−30 mm at 180°</text>
+  <circle r="5" fill="#192d3e"/>
+  <path d="M-58 -26L-6 -3" stroke="#192d3e" stroke-width="1.2"/><text x="-70" y="-26" font-size="19">O</text>
+  <rect x="22" y="-57" width="89" height="23" fill="#e4f3ee"/><text x="66" y="-39" font-size="19" fill="#095d58">+30 mm</text>
+  <text x="103" y="26" font-size="19" fill="#192d3e">P</text>
+ </g>
+ <path d="M36 456H424M496 456H884" stroke="#d4d3ca" stroke-width="1.5"/>
+ <g font-size="20" font-weight="bold">
+  <text x="230" y="492">The marked points are opposite.</text>
+  <text x="690" y="492">Both readings land at P.</text>
+ </g>
+</g>
+</svg>

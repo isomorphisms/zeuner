@@ -4,9 +4,15 @@ Where is the slide valve when the crank points in a given direction? On [Plate I
 
 Gustav Zeuner used this drawing to work out when steam enters and leaves a cylinder. At the [1893 International Electrical Congress in Chicago](https://forum.aethercosmology.com/uploads/short-url/g5TdeZ5OHaPuNdf3mF8e4toGJM5.pdf#page=2), Charles Proteus Steinmetz asked why electrical engineers made so little use of a polar diagram already familiar to mechanical engineers.
 
+[Five foldout plates](plates/README.md) · [Worked example](problem-1.md) · [From a circle to j](circles.md) · [Sources and editions](sources.md)
+
+[![Plate I. The eccentric drives the slide valve above the cylinder. Below are the valve circles, steam events and cutoff construction.](plates/plate-1.jpg)](plates/plate-1.jpg)
+
+*Plate I, 1869. [ETH-Bibliothek Zürich, Rar 17385](https://www.e-rara.ch/zut/content/titleinfo/16525703), public domain. [Open the full-size plates PDF](https://www.e-rara.ch/download/pdf/16695551.pdf#page=2).*
+
 ## Reading the drawings
 
-Gustav Zeuner, [*Treatise on Valve-Gears*](https://doi.org/10.3931/e-rara-61045), third edition, translated by Moritz Müller, London, E. & F. N. Spon, 1869. The page numbers below are the ones printed in the book.
+Gustav Zeuner, [*Treatise on Valve-Gears*](https://doi.org/10.3931/e-rara-61045), third edition, translated by Moritz Müller, London, E. & F. N. Spon, 1869. The page numbers below are the ones printed in the book. Use [the page concordance](sources.md#finding-the-right-page) to switch scans. The Harvard copy skips pages 14 and 15.
 
 | Open the original | What to look for |
 | --- | --- |
@@ -25,6 +31,12 @@ Read [Zeuner’s footnote on page 14](https://www.e-rara.ch/zut/download/pdf/165
 
 In [*Complex Quantities and Their Use in Electrical Engineering*, pages 36–38](https://forum.aethercosmology.com/uploads/short-url/g5TdeZ5OHaPuNdf3mF8e4toGJM5.pdf#page=4), Steinmetz keeps the diameter as a vector and writes its horizontal and vertical components as a + jb. Multiplication by j sends (a, b) to (−b, a). In his convention that quarter-turn represents a quarter-period **lag**. [Second scan of the paper](https://www.nzdr.ru/data/media/biblio/nauka/af/3.%20Aether%20Mage/Steinmetz-CPComplexQuantitiesandTheirUseinElectricalEngineering.pdf#page=2).
 
+[![Reading the opposite dead centres on a pair of circles and on a single signed circle.](dead-centres.svg)](circles.md)
+
+[Follow the construction from the signed radius to j.](circles.md)
+
 ## Testing the approximation
 
 What would a valve draw if it held the pencil? William Dennis Marks describes a [model of Stephenson’s link motion](https://rexresearch1.com/SteamLibrary/RelativeProportionsSteamengineMarks.pdf#page=194) in *The Relative Proportions of the Steam-Engine* (1884), §74. The crank drove a rotating drawing board while a pencil followed the valve. [Figure 32](https://rexresearch1.com/SteamLibrary/RelativeProportionsSteamengineMarks.pdf#page=195) shows the apparatus. [Page 190](https://rexresearch1.com/SteamLibrary/RelativeProportionsSteamengineMarks.pdf#page=197) reports discrepancies beyond the correction Zeuner had set aside.
+
+Compare [the calculated diagram, figure 35](https://rexresearch1.com/SteamLibrary/RelativeProportionsSteamengineMarks.pdf#page=204), with [the traces from the model, figures 37 and 38](https://rexresearch1.com/SteamLibrary/RelativeProportionsSteamengineMarks.pdf#page=207). The attachment of the eccentric rods introduces an error that can vanish at dead centre yet affect the cutoff. [Read the experiment and the 1858–59 exchange on short rods](sources.md).
